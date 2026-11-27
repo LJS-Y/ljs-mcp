@@ -1,8 +1,8 @@
 [
   {
     "name": "ljs-tools",
-    "version": "1.0.4",
-    "description": "Vue3 前端工具库与常用组件全家桶（基于 Element Plus）：日期/数字/判空/字典/树处理/表单限制/国密 SM2-SM4 加解密/水印/脱敏/HTML 转 PDF/WebSocket/MQTT + 9 个常用组件，适合若依等中后台项目开箱即用",
+    "version": "1.0.5",
+    "description": "若依中后台项目重复写的判空、日期格式化、字典回显、金额千分位、国密加解密，这个包一次装齐（Vue3 + Element Plus，20 个方法库 + 9 个组件）",
     "scenarios": [
       {
         "label": "前端工具库",
