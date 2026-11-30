@@ -313,8 +313,8 @@
   },
   {
     "name": "ljs-s-timeline",
-    "version": "2.0.3",
-    "description": "Vue3 蛇形时间轴组件：S 形时间线布局，节点与连线样式可配置，适合流程步骤、里程碑、审批轨迹展示",
+    "version": "3.0.0",
+    "description": "蛇形时间轴（S 形）Vue3 组件：el-timeline 做不出 S 形布局，这个可以。节点连线可配置，适合流程步骤、里程碑、审批轨迹",
     "scenarios": [
       {
         "label": "蛇形时间轴",
@@ -355,8 +355,8 @@
       "s-timeline",
       "timeline vue3"
     ],
-    "whenToUse": "流程步骤、里程碑、审批轨迹等「时间轴/步骤条」展示，需要蛇形折返布局节省纵向空间。",
-    "whenNotToUse": "需要交互（点击节点等，无任何事件）；数据频繁变动的实时场景（每次全量重排）。",
+    "whenToUse": "流程步骤、里程碑、审批轨迹等「时间轴/步骤条」展示，需要蛇形折返布局节省纵向空间；需要变宽节点（权重）。",
+    "whenNotToUse": "需要交互（点击节点等，无任何事件）；数据频繁变动的实时场景（每次全量重排）；行高需要随内容自适应的场景（v3 行高固定）。",
     "install": "npm i ljs-s-timeline",
     "deprecated": false
   },
